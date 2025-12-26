@@ -1,0 +1,25 @@
+.keyboard {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.key {
+  width: 55px;
+  height: 55px;
+  margin: 6px;
+  border-radius: 8px;
+  background: #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.key.active {
+  background: #4caf50;
+  color: white;
+}

@@ -1,0 +1,9 @@
+.stats {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  background: #f1f1f1;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}

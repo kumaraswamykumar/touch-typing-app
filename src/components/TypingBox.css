@@ -1,0 +1,13 @@
+.typing-box {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  border-radius: 6px;
+  border: 2px solid #ccc;
+  outline: none;
+  margin: 15px 0;
+}
+
+.typing-box:focus {
+  border-color: #4caf50;
+}
